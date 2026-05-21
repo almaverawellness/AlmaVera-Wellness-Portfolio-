@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AlmaVera Wellness - Portfolio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; color: #2c2c2a; line-height: 1.7; background: #f9f9f7; }
+    
+    .container { max-width: 900px; margin: 0 auto; padding: 2rem; }
+    
+    .header { text-align: center; margin-bottom: 3rem; padding: 2rem 0; border-bottom: 1px solid #e0dfd8; }
+    .logo { width: 100px; height: 100px; margin: 0 auto 1.5rem; background: #f5f1e8; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 56px; }
+    h1 { font-size: 32px; font-weight: 500; margin-bottom: 0.5rem; color: #1a1a18; }
+    .tagline { font-size: 16px; color: #6b6a66; max-width: 600px; margin: 1rem auto; line-height: 1.6; }
+    
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; margin: 2.5rem 0; }
+    .stat { background: white; padding: 1.5rem; border-radius: 8px; border: 1px solid #e0dfd8; text-align: center; }
+    .stat-number { font-size: 24px; font-weight: 600; color: #1a1a18; margin-bottom: 0.5rem; }
+    .stat-label { font-size: 13px; color: #8b8985; text-transform: uppercase; letter-spacing: 0.5px; }
+    
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin: 2.5rem 0; }
+    .card { background: white; padding: 1.75rem; border-radius: 8px; border: 1px solid #e0dfd8; }
+    .card h3 { font-size: 18px; font-weight: 500; margin-bottom: 1rem; color: #1a1a18; }
+    .card p { font-size: 14px; color: #6b6a66; line-height: 1.7; margin-bottom: 1rem; }
+    .card ul { list-style: none; padding-left: 0; }
+    .card li { font-size: 14px; color: #6b6a66; margin: 0.6rem 0; padding-left: 1.5rem; position: relative; }
+    .card li:before { content: "•"; position: absolute; left: 0; color: #a9a5a0; }
+    
+    .highlight { color: #1a1a18; font-weight: 600; }
+    
+    .divider { height: 1px; background: #e0dfd8; margin: 2.5rem 0; }
+    
+    .cta-section { background: #f5f1e8; padding: 2rem; border-radius: 8px; text-align: center; margin: 2.5rem 0; }
+    .cta-section h3 { font-size: 18px; font-weight: 500; margin-bottom: 1rem; color: #1a1a18; }
+    .cta-section p { font-size: 14px; color: #6b6a66; margin-bottom: 1.5rem; }
+    
+    .button { display: inline-block; background: white; border: 1px solid #d1cdc5; padding: 0.75rem 1.5rem; border-radius: 6px; font-size: 14px; font-weight: 500; color: #1a1a18; text-decoration: none; margin: 0 0.5rem; transition: all 0.3s ease; }
+    .button:hover { background: #f5f1e8; border-color: #a9a5a0; }
+    
+    .footer { text-align: center; padding: 2rem 0; border-top: 1px solid #e0dfd8; margin-top: 3rem; }
+    .founder-name { font-size: 16px; font-weight: 500; color: #1a1a18; margin-bottom: 0.25rem; }
+    .founder-title { font-size: 14px; color: #6b6a66; }
+    .founder-location { font-size: 12px; color: #a9a5a0; margin-top: 0.5rem; }
+    
+    @media (max-width: 768px) {
+      .container { padding: 1.5rem; }
+      h1 { font-size: 26px; }
+      .grid { grid-template-columns: 1fr; }
+      .stats { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  
+  <div class="header">
+    <div class="logo">♥</div>
+    <h1>AlmaVera Wellness</h1>
+    <p class="tagline">Personalized mobile wellness visits for older adults, designed to support calm, connection, and meaningful engagement in the comfort of home.</p>
+  </div>
+
+  <div class="stats">
+    <div class="stat">
+      <div class="stat-number">65+</div>
+      <div class="stat-label">Target age group</div>
+    </div>
+    <div class="stat">
+      <div class="stat-number">$90–180</div>
+      <div class="stat-label">Per session rate</div>
+    </div>
+    <div class="stat">
+      <div class="stat-number">60–90 min</div>
+      <div class="stat-label">Visit duration</div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="grid">
+    <div class="card">
+      <h3>The Problem</h3>
+      <p>Many older adults experience loneliness, loss, and reduced social connection. Existing services are often too clinical, too generic, or not personalized. There's a gap between clinical care and meaningful day-to-day wellness support.</p>
+    </div>
+    <div class="card">
+      <h3>Our Solution</h3>
+      <ul>
+        <li><span class="highlight">Personalized</span> — each visit shaped around the individual</li>
+        <li><span class="highlight">Mobile & in-home</span> — service comes to the client</li>
+        <li><span class="highlight">Relationship-based</span> — built on warmth and trust</li>
+        <li><span class="highlight">Mind-body approach</span> — calm, creativity, engagement</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h3>What's included in a visit</h3>
+      <ul>
+        <li>Warm welcome & consent</li>
+        <li>Gentle breathwork & grounding</li>
+        <li>Personalized creative activity</li>
+        <li>Sharing circle & feedback</li>
+      </ul>
+      <p style="margin-top: 1rem; font-size: 13px; color: #8b8985;">Activities: music, art, storytelling, games, mindfulness, purposeful engagement</p>
+    </div>
+    <div class="card">
+      <h3>Who we serve</h3>
+      <ul>
+        <li><span class="highlight">B2C:</span> Older adults 65+, adult children 40–65</li>
+        <li><span class="highlight">B2B:</span> Retirement residences, community organizations, care settings</li>
+      </ul>
+      <p style="margin-top: 1rem;">Ideal customer: An older adult seeking a personal alternative to generic companionship.</p>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Revenue model</h3>
+      <ul>
+        <li><span class="highlight">60-min individual:</span> $90</li>
+        <li><span class="highlight">90-min individual:</span> $120</li>
+        <li><span class="highlight">Small group (4–5):</span> $28–35/person</li>
+        <li><span class="highlight">Residence group (6–8):</span> $22–30/person</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Founder background</h3>
+      <p><span class="highlight">Sara Jesabel Sanabria Carrillo</span> is a Cognitive Science student at the University of Toronto with minors in Italian, Buddhism, Psychology, and Mental Health. Academic grounding in mindfulness and meditation, volunteer experience in Nepal, and deep personal motivation.</p>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="card" style="margin-bottom: 1.5rem;">
+    <h3>Summer 2025 goals</h3>
+    <ul>
+      <li>Launch AlmaVera Wellness & Co. professionally</li>
+      <li>Offer pilot and paid sessions to early clients</li>
+      <li>Build trust through outreach and word-of-mouth</li>
+      <li>Refine service based on real client feedback</li>
+      <li>Develop a strong foundation for long-term growth</li>
+    </ul>
+  </div>
+
+  <div class="cta-section">
+    <h3>Ready to learn more?</h3>
+    <p>Connect with us or request a consultation to see how AlmaVera Wellness can support your community.</p>
+    <div>
+      <a href="mailto:sara@almavera.ca" class="button">Get in touch</a>
+      <a href="#" class="button">Learn more ↗</a>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p class="founder-name">Sara Jesabel Sanabria Carrillo</p>
+    <p class="founder-title">Founder, AlmaVera Wellness & Co.</p>
+    <p class="founder-location">Toronto, Ontario</p>
+  </div>
+
+</div>
+
+</body>
+</html>
